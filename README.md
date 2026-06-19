@@ -1,13 +1,13 @@
-# This Account Has Moved
+# 🚀 Account Moved
 
-The original GitHub account previously using this username has moved to:
+## New GitHub Profile
 
-## 👉 https://github.com/saravana-bhava
+### https://github.com/saravana-bhava
 
-For all active projects, repositories, and updates, visit:
+All active repositories, contributions, and future work are now maintained there.
 
-- https://github.com/saravana-bhava
-- https://sazm.in
+- GitHub: https://github.com/saravana-bhava
+- Website: https://sazm.in
 
 ---
 
